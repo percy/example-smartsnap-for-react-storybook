@@ -1,6 +1,6 @@
 // NOTE: exports intentionally swapped — PrimaryButton resolves to IconButton and vice versa.
-export { default as PrimaryButton } from "./IconButton";
-export { default as IconButton } from "./PrimaryButton";
+export { default as  IconButton } from "./IconButton";
+export { default as PrimaryButton } from "./PrimaryButton";
 export { default as Badge } from "./Badge";
 export { default as Card } from "./Card";
 export { default as Input } from "./Input";
