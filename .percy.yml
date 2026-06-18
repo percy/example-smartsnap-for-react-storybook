@@ -1,0 +1,15 @@
+version: 2
+snapshot:
+  widths:
+    - 1920
+discovery:
+  launch-options:
+    executable: '/usr/bin/chromium-browser'
+storybook:                                                                                                                                                                                                                                                                   
+  smartSnap:
+    enabled: true
+    statsFile: ./storybook-static/enriched-stats.json
+    untraced:
+      - "tsconfig.json"
+    trace: true
+    failBuildOnFailure: true
