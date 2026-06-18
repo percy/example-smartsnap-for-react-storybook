@@ -6,6 +6,7 @@ import {
   Input,
   Alert,
   Header,
+  Footer,
   Avatar,
   Spinner,
 } from "./components";
@@ -34,6 +35,7 @@ export default function App() {
           </div>
         </Card>
       </main>
+      <Footer />
     </div>
   );
 }
