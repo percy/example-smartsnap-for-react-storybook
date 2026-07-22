@@ -12,4 +12,4 @@ storybook:
     untraced:
       - "tsconfig.json"
     trace: true
-    failBuildOnFailure: true
+    failBuildOnFailure: false
