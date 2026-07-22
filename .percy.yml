@@ -6,7 +6,7 @@ discovery:
   launch-options:
     executable: '/usr/bin/chromium-browser'
 storybook:                                                                                                                                                                                                                                                                   
-  smartSnap:
+  intelliStory:
     enabled: true
     statsFile: ./storybook-static/enriched-stats.json
     untraced:
